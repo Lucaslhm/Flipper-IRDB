@@ -1,0 +1,56 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Power
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 6B 00 00 00
+# 
+name: Temp Up
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 65 00 00 00
+# 
+name: Temp Down
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 68 00 00 00
+# 
+name: Mode
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 66 00 00 00
+# 
+name: Speed
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 64 00 00 00
+# 
+name: Swing
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 67 00 00 00
+# 
+name: Timer
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 69 00 00 00
+# 
+name: Night Mode
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 6A 00 00 00
+# 
+name: Degree Change
+type: parsed
+protocol: NEC
+address: 81 00 00 00
+command: 6C 00 00 00
