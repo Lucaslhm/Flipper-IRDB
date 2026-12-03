@@ -17,21 +17,21 @@ Version: 1
 # Modulation
 #
 #       |<------[logical 1]------>| |<------[logical 0]------>|
-#       |███████████████          | |          ███████████████|
-#       |███████████████          | |          ███████████████|
-# ▄▄▄▄▄ |███████████████▄▄▄▄▄▄▄▄▄▄| |▄▄▄▄▄▄▄▄▄▄███████████████| ▄▄▄▄▄
+#       |███████████████          | |█████████                |
+#       |███████████████          | |█████████                |
+# ▄▄▄▄▄ |███████████████▄▄▄▄▄▄▄▄▄▄| |█████████▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄| ▄▄▄▄▄
 #       |<----1.25ms--->|<-0.4ms->| |<-0.4ms->|<----1.25ms--->|
 #
 # The protocol uses pulse width encoding, though both symbols come to the same
 # overall length of 1.6ms. The symbol for a logical 1 is a 1.2ms burst followed
-# by a 0.4ms gap. The symbol for a logical 0 is the reverse of this, so a 0.4ms
-# gap followed by a 1.2ms burst.
+# by a 0.4ms gap. The symbol for a logical 0 is the inverse of this, so a 0.4ms
+# burst followed by a 1.2ms gap.
 #
 # Protocol
 #
 #   |[ 1 ][ 1 ]|[ 0 ][ 1 ][ 1 ]|[ 0 ][ 0 ][ 0 ][ 0 ][ 0 ][ 0 ][ 1 ]|
-#   |███  ███  |  ██████  ███  |  ███  ███  ███  ███  ███  ██████  |
-# ▄▄|███▄▄███▄▄|▄▄██████▄▄███▄▄|▄▄███▄▄███▄▄███▄▄███▄▄███▄▄██████▄▄|▄▄
+#   |███  ███  |█    ███  ███  |█    █    █    █    █    █    ███  |
+# ▄▄|███▄▄███▄▄|█▄▄▄▄███▄▄███▄▄|█▄▄▄▄█▄▄▄▄█▄▄▄▄█▄▄▄▄█▄▄▄▄█▄▄▄▄███▄▄|▄▄
 #   |          |MSB         LSB|MSB                             LSB|
 #   |<-Header->|<-- Address -->|<------------ Command ------------>|
 #
