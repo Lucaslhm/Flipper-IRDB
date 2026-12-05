@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - '**/*.ir'
+  workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
 
 jobs:
   lint:
