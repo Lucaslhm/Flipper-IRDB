@@ -15,13 +15,13 @@ protocol: NEC
 address: 00 00 00 00
 command: 02 00 00 00
 #
-name: 3D Effect
+name: 3D_Effect
 type: parsed
 protocol: NEC
 address: 00 00 00 00
 command: 06 00 00 00
 #
-name: Input Sel
+name: Input_Sel
 type: parsed
 protocol: NEC
 address: 00 00 00 00
@@ -39,37 +39,37 @@ protocol: NEC
 address: 00 00 00 00
 command: 10 00 00 00
 #
-name: Bass +
+name: Bass_up
 type: parsed
 protocol: NEC
 address: 00 00 00 00
 command: 0A 00 00 00
 #
-name: Bass -
+name: Bass_dn
 type: parsed
 protocol: NEC
 address: 00 00 00 00
 command: 0E 00 00 00
 #
-name: Treble +
+name: Treble_up
 type: parsed
 protocol: NEC
 address: 00 00 00 00
 command: 09 00 00 00
 #
-name: Treble -
+name: Treble_dn
 type: parsed
 protocol: NEC
 address: 00 00 00 00
 command: 0D 00 00 00
 #
-name: Balance L
+name: Balance_L
 type: parsed
 protocol: NEC
 address: 00 00 00 00
 command: 0C 00 00 00
 #
-name: Balance R
+name: Balance_R
 type: parsed
 protocol: NEC
 address: 00 00 00 00
