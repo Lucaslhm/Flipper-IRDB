@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
-#
+# 
+# Planar TV EP5814K
+# 
 name: INFO
 type: raw
 frequency: 38000
