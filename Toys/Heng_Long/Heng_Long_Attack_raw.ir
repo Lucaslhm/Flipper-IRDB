@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# Heng Long Tank Attack toy
+# 
 name: Attack
 type: raw
 frequency: 38000
