@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# Akires HB-150RT Infrared Heater
+# 
 name: Infr_pwr
 type: raw
 frequency: 38000
