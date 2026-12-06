@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# BenQ Hotkey Puck G3 Monitor
+# 
 name: Dial_press
 type: parsed
 protocol: NECext
