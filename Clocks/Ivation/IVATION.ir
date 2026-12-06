@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# Ivation large wall clocks. https://www.ivationproducts.com/products/ivation-large-digital-clock-48-led-wall-clock-with-stopwatch-alarms-timer-temp-remote-red
+# 
 name: Clock
 type: parsed
 protocol: NEC
