@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# Edifier RC10A6 (used with Edifier XM6PF speaker)
+# 
 name: Mute
 type: parsed
 protocol: NECext
