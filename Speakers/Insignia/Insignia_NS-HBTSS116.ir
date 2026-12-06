@@ -1,0 +1,72 @@
+Filetype: IR signals file
+Version: 1
+#
+# Insignia NS-HBTSS116 RC
+# Remote for Insignia NS-HBTSS116 Powered Bluetooth Bookshelf Speakers
+# (also fits NS-HBTSS116RC, and reportedly some NS-SB models, which use
+#  interchangeable OEM replacement remotes -- untested).
+#
+# Hand-captured with a Flipper Zero: Vol_up/Vol_dn/Mute came from the shared IR
+# address of an unrelated Onn TV Box remote; Power/Aux/Bluetooth/Rca/Play_pause/Prev/Next
+# were brute-forced through command bytes 0x00-0xFF at that same address.
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 08 F7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 6A 95 00 00
+#
+name: Vol_up
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 61 9E 00 00
+#
+name: Vol_dn
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 60 9F 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 6D 92 00 00
+#
+name: Bluetooth
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: D4 2B 00 00
+#
+name: Rca
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 77 88 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 1A E5 00 00
+#
+name: Prev
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 1C E3 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 85 ED 00 00
+command: 1D E2 00 00
+#
