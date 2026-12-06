@@ -1,5 +1,6 @@
 Filetype: IR signals file
 Version: 1
+#
 # Hantech/JHS A018-12KR2A mobile air conditioner
 # Also sold/rebranded as Hantech A018-12KR2/A family devices.
 # Contains: On alias, Off, Cool 16-25C Fan 1-3, Dry, Fan only 1-3.
