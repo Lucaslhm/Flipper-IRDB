@@ -1,7 +1,8 @@
 Filetype: Bruce IR File
 Version: 1
 #
-# Teac RC-1313
+# Teac RC-1313 (tested with AI-301DA amplifier)
+#
 name: Mute
 type: raw
 frequency: 38000
