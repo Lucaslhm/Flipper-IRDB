@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# T&V Vertrag BT Optical Speakers
+# 
 name: Vol_up
 type: parsed
 protocol: NEC
