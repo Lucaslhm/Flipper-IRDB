@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# Teufel Cinebar 11 Soundbar
+#
 name: Power
 type: parsed
 protocol: NECext
