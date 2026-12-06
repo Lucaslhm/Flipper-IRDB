@@ -1,6 +1,8 @@
 Filetype: IR signals file
 Version: 1
 # 
+# Toshiba CT487 TV
+#
 name: Pwr
 type: parsed
 protocol: NEC
