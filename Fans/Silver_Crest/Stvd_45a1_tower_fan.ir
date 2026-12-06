@@ -1,6 +1,10 @@
 Filetype: IR signals file
 Version: 1
 # 
+# Silvercrest STVD 45 A1 Tower Fan
+# https://www.testberichte.de/p/lidl-silvercrest-tests/stvd-45-a1-testbericht.html
+# Remote is from HOYER Handel GmbH, article number: STVD45A1-15-WH_WEB
+# 
 name: Power
 type: raw
 frequency: 38000
