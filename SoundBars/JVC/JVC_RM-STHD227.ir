@@ -1,7 +1,8 @@
 Filetype: IR signals file
 Version: 1
 #
-# Brand: JVC, Remote Model: RM-STHD227, Device Model: TH-D227B, Device Type: Soundbar
+# Remote: JVC RM-STHD227
+# Device: TH-D227B Soundbar
 #
 name: Power
 type: parsed
