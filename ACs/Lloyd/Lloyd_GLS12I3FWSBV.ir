@@ -6,7 +6,6 @@ Version: 1
 # Carrier frequency: 38kHz | Modulation: Pulse Distance (1050us mark, 550us / 2550us space)
 # Total buttons: 49
 #
-#
 name: Power_Off
 type: raw
 frequency: 38000
