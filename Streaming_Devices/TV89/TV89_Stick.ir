@@ -1,5 +1,6 @@
 Filetype: IR signals file
 Version: 1
+#
 # Remote for TV89 Stick - NEC Protocol (Address 0x01)
 #
 name: Power
