@@ -1,0 +1,20 @@
+name: Case collision check
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch: # Allows running this check manually from the Actions tab
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check case-insensitive path collisions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check tracked paths
+        run: python3 .github/scripts/check_case_collisions.py
