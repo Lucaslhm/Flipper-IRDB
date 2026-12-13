@@ -1,0 +1,101 @@
+Filetype: IR signals file
+Version: 1
+# 
+# Genius SW-HF5.1 4600 5.1 speaker system (remote has no power key)
+# Captured from the original remote with a Tuya IR blaster
+# 
+name: Vol_up
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 95 00 00 00
+# 
+name: Vol_dn
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 81 00 00 00
+# 
+name: Mute
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 82 00 00 00
+# 
+name: Woofer_up
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 94 00 00 00
+# 
+name: Woofer_dn
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 80 00 00 00
+# 
+name: Front_up
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 86 00 00 00
+# 
+name: Front_dn
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 84 00 00 00
+# 
+name: Rear_up
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 85 00 00 00
+# 
+name: Rear_dn
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 8D 00 00 00
+# 
+name: Center_up
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 8A 00 00 00
+# 
+name: Center_dn
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 88 00 00 00
+# 
+name: Reset
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 96 00 00 00
+# 
+name: TV
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 8C 00 00 00
+# 
+name: DVD
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 8E 00 00 00
+# 
+name: Game
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 92 00 00 00
+# 
+name: CD_MP3
+type: parsed
+protocol: NEC
+address: C0 00 00 00
+command: 90 00 00 00
