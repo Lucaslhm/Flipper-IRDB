@@ -1,0 +1,72 @@
+Filetype: IR signals file
+Version: 1
+# WiMiUS P62: signals observed to operate the projector.
+# Power is a toggle. Autofocus also invokes keystone correction.
+# Sources: WiMiUS K1 Flipper-IRDB and P62/Yaber Pro V9 Harmony profile.
+# https://github.com/pickysysadmin/logitech-harmony-ir-archive/blob/main/codesets/8c/8cf9637038b83613.json
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0B 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1A 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 17 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 53 00 00 00
+#
+name: Vol_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 48 00 00 00
+#
+name: Vol_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 49 00 00 00
+#
+name: Aspect_ratio
+type: parsed
+protocol: NEC
+address: 02 00 00 00
+command: 0C 00 00 00
+#
+name: Focus_up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 56 00 00 00
+#
+name: Focus_down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 57 00 00 00
+#
+name: AutoFocus_Keystone
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: B6 00 00 00
+#
+name: Flip
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 0F 00 00 00
