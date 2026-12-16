@@ -1,0 +1,91 @@
+Filetype: IR signals file
+Version: 1
+#
+# ThundeaL TD80W projector, FCC ID on the label: 2BA3C-H89
+# Captured from the original remote, not yet tested on the projector
+# NECext, address 0x6B86 - same codes as Groview, Putrims S28 and TOPTRO TR25
+# M = main menu key, Menu = three-line key
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 0A F5 00 00
+#
+name: M
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 4C B3 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 0B F4 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 55 AA 00 00
+#
+name: Left
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 15 EA 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 14 EB 00 00
+#
+name: Right
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 59 A6 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 18 E7 00 00
+#
+name: Vol_dn
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 48 B7 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 4A B5 00 00
+#
+name: Vol_up
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 0E F1 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 4D B2 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 4E B1 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 86 6B 00 00
+command: 09 F6 00 00
