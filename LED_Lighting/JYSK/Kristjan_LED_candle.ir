@@ -3,6 +3,7 @@ Version: 1
 #
 # JYSK KRISTJAN LED candle
 # https://jysk.com.mt/product/pillar-candle-kristjan-3pcs-pk-w-led/
+# Also works for LED Lytes square candles (https://www.amazon.co.uk/dp/B01K8S3OYM)
 # 
 name: On
 type: parsed
