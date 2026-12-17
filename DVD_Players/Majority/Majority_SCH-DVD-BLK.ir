@@ -1,0 +1,92 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Power
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 59 00 00 00
+# 
+name: Eject
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 19 00 00 00
+# 
+name: Play_Pause
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 4A 00 00 00
+# 
+name: Stop
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 68 00 00 00
+# 
+name: Setup
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 45 00 00 00
+# 
+name: Return
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 05 00 00 00
+# 
+name: OK
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1A 00 00 00
+# 
+name: UP
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 06 00 00 00
+# 
+name: Down
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 16 00 00 00
+# 
+name: Left
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 5A 00 00 00
+# 
+name: Right
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 1B 00 00 00
+# 
+name: Menu
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 07 00 00 00
+# 
+name: Vol_Up
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 55 00 00 00
+# 
+name: Vol_Down
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 9051 4434 670 462 618 515 698 433 618 1647 618 513 619 513 619 513 618 513 619 1647 617 1648 617 1648 616 516 615 1676 614 1650 615 1651 613 1651 614 518 614 1651 613 518 614 518 614 1651 613 518 614 518 613 519 614 1651 613 518 614 1651 614 1651 613 519 614 1651 613 1652 613 1651 613 39502 9051 2196 616 96131 9047 2195 617
+# 
+name: Mute
+type: parsed
+protocol: NEC
+address: 08 00 00 00
+command: 03 00 00 00
