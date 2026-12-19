@@ -1,0 +1,81 @@
+Filetype: IR signals file
+Version: 1
+#
+# Yme LC003RS rechargeable LED candles; 12-button remote
+# Product ASIN: B0CYZGVFZP
+# https://www.amazon.de/dp/B0CYZGVFZP
+# Captured from the original remote with Flipper Zero (official firmware 1.5.1).
+# SL, FL, BF and Light retain their original button labels.
+# Power_on preserves the complete RAW capture, including NEC repeat packets.
+#
+name: Power_on
+type: raw
+frequency: 38000
+duty_cycle: 0.330000
+data: 8932 4417 716 1605 644 1605 645 484 645 1607 644 485 644 484 645 1606 645 1605 646 1607 644 1606 644 485 644 486 643 1606 644 485 644 486 643 1608 643 486 643 486 595 534 595 534 644 1608 643 486 643 1607 644 487 642 1607 643 1606 644 1606 645 1605 645 485 644 1607 643 485 644 1607 644 38380 8998 2224 645 95507 9000 2223 647 95509 8999 2225 645 95548 9005 2224 597
+#
+name: Power_off
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 5F A0 00 00
+#
+name: Brightness_dn
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 40 BF 00 00
+#
+name: Brightness_up
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 4A B5 00 00
+#
+name: SL
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 3F C0 00 00
+#
+name: FL
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 3B C4 00 00
+#
+name: BF
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 30 CF 00 00
+#
+name: Light
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 3A C5 00 00
+#
+name: Timer_2h
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 20 DF 00 00
+#
+name: Timer_4h
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 2F D0 00 00
+#
+name: Timer_6h
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 2A D5 00 00
+#
+name: Timer_8h
+type: parsed
+protocol: NECext
+address: CB 93 00 00
+command: 2C D3 00 00
