@@ -1,0 +1,175 @@
+Filetype: IR signals file
+Version: 1
+#
+# TCL 55C61B TV
+# Converted from working IR Blaster remote app captured using ESP32-S3 (Flipper RCA protocol)
+# Note: IR files are not tested on Arduino or ESP32
+#
+name: Mute
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: FC 00 00 00
+#
+name: Power
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 54 00 00 00
+#
+name: Profile
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: C1 00 00 00
+#
+name: Settings
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: F3 00 00 00
+#
+name: Voice
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 3A 00 00 00
+#
+name: Up
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 9A 00 00 00
+#
+name: Down
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 1A 00 00 00
+#
+name: Right
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: EA 00 00 00
+#
+name: Left
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 6A 00 00 00
+#
+name: Ok
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 2F 00 00 00
+#
+name: Back
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: E4 00 00 00
+#
+name: Home
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 10 00 00 00
+#
+name: Live_tv
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 58 00 00 00
+#
+name: Vol_up
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: F4 00 00 00
+#
+name: Vol_dn
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 74 00 00 00
+#
+name: Input
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: C5 00 00 00
+#
+name: Ch_next
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: B4 00 00 00
+#
+name: Ch_prev
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 34 00 00 00
+#
+name: Menu
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 37 00 00 00
+#
+name: TCL_home
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: FE 00 00 00
+#
+name: Num_123
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: B3 00 00 00
+#
+name: Info
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 3C 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: F7 00 00 00
+#
+name: Prime_video
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 83 00 00 00
+#
+name: Sony_liv
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: D4 00 00 00
+#
+name: Web
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: C6 00 00 00
+#
+name: YouTube
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: 47 00 00 00
+#
+name: TCL_channel
+type: parsed
+protocol: RCA
+address: 0F 00 00 00
+command: C7 00 00 00
+#
