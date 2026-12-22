@@ -1,0 +1,115 @@
+Filetype: IR signals file
+Version: 1
+#
+# Zebronics ZEB-JUKE BAR 3500 Soundbar
+# Converted from working IR Blaster remote app captured using ESP32-S3 (32-bit NECext codes)
+# Note: IR files are not tested on Arduino or ESP32
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 4D 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 43 00 00 00
+#
+name: Pair
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1C 00 00 00
+#
+name: Input
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1D 00 00 00
+#
+name: Vol_up
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0B 00 00 00
+#
+name: Vol_dn
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0E 00 00 00
+#
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0D 00 00 00
+#
+name: Reset
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 0D 00 00 00
+#
+name: Prev
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 10 00 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 11 00 00 00
+#
+name: Music
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 45 00 00 00
+#
+name: Movie
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 47 00 00 00
+#
+name: News
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 4E 00 00 00
+#
+name: Treble_up
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 1A 00 00 00
+#
+name: 3D
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 4C 00 00 00
+#
+name: Treble_dn
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 42 00 00 00
+#
+name: Bass_up
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 17 00 00 00
+#
+name: Bass_dn
+type: parsed
+protocol: NECext
+address: 83 B6 00 00
+command: 18 00 00 00
+#
