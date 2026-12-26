@@ -1,0 +1,221 @@
+Filetype: IR signals file
+Version: 1
+#
+# Hitachi VT-RM151A VCR remote
+# Compatible VCRs: VT-M151, VT-M151A, VT-M151AW, VT-M161A, VT-UX625SA
+# Captured in VCR mode. NEC address 0x60, except Record at 0x61.
+#
+# Mode buttons: VCR, CATV, and TV select the device. Those three keys send no IR.
+# Press VCR, then a function button, for the VCR codes in this file.
+# Press TV or CATV, then a function button, for the programmed brand codes.
+#
+# TV programming: hold TV and press a brand key.
+# Hitachi 1, Zenith 2, Sony 3, Magnavox 4, Sanyo 5, Gold Star 6/8, Toshiba 7,
+# Panasonic 9, RCA 0, plus CHANNEL, 100/ENT, LAST CH, and DISPLAY on some charts.
+# This remote was captured while set to Hitachi TV.
+#
+# CATV programming: hold CATV and press a brand key.
+# Jerrold 1/2/3, Hamlin 4, Zenith 5, Scientific Atlanta 6, Pioneer 7, Philips 8.
+#
+# Where these codes are in this repository:
+# VCR: VCR/Hitachi/Hitachi_VT-RM151A.ir
+#      _Converted_/CSV/H/Hitachi/VCR/96_-1.ir
+#      _Converted_/Pronto/H/Hitachi/HITACHI_VT-UX625A.ir
+# TV:  TVs/Hitachi/, TVs/Zenith/, TVs/Sony/, TVs/Magnavox/, TVs/Sanyo/,
+#      TVs/Toshiba/, TVs/Panasonic/, TVs/RCA/, TVs/JVC/, TVs/Sharp/, TVs/LG/
+#      Hitachi TV: _Converted_/CSV/H/Hitachi/TV/80_-1.ir
+#      Mitsubishi TV: _Converted_/Pronto/M/Mitsubishi/ and _Converted_/CSV/M/Mitsubishi/TV/
+# CATV: Cable_Boxes/ for later boxes
+#      Jerrold: _Converted_/Pronto/J/Jerrold/
+#      General Instruments: _Converted_/Pronto/G/General_Instruments/
+#      Pioneer cable: _Converted_/Pronto/P/Pioneer/CABLE_BOX.ir
+#      Zenith cable: _Converted_/Pronto/Z/Zenith/(Cable_Tuner).ir
+#      Hamlin and Scientific Atlanta were not found by name in this repository.
+#
+# Mute, Volume, and PREV CH send Hitachi TV punch-through codes and are omitted.
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 17 00 00 00
+#
+name: VCR/TV
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 16 00 00 00
+#
+name: AVX
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 34 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 0D 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 0E 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 0F 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 39 00 00 00
+#
+name: Guide
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 3B 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 1C 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 1D 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 1E 00 00 00
+#
+name: Display
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 42 00 00 00
+#
+name: Clear
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 41 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 1F 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 04 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 05 00 00 00
+#
+name: Enter
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 8B 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 0C 00 00 00
+#
+name: Ch_prev
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 18 00 00 00
+#
+name: Ch_next
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 19 00 00 00
+#
+name: Index
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 45 00 00 00
+#
+name: Fast_ba
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 0A 00 00 00
+#
+name: Play
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 14 00 00 00
+#
+name: Fast_fo
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 09 00 00 00
+#
+name: Record
+type: parsed
+protocol: NEC
+address: 61 00 00 00
+command: 14 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 1A 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 0B 00 00 00
+#
+name: F_adv
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 10 00 00 00
+#
+name: Tape_speed
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 30 00 00 00
+#
+name: Tracking_dn
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 01 00 00 00
+#
+name: Tracking_up
+type: parsed
+protocol: NEC
+address: 60 00 00 00
+command: 00 00 00 00
