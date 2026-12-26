@@ -1,0 +1,206 @@
+Filetype: IR signals file
+Version: 1
+#
+# Samsung MF59-00267A remote for SIR-T451 / SIRT451 HDTV receiver
+# Samsung32 address 09 for receiver buttons
+# MUTE, Vol_up, and Vol_dn use Samsung TV address 07
+# SET is a remote-programming button and sends no IR
+# All listed buttons were live-captured
+#
+name: Power
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 02 00 00 00
+#
+name: 1
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 04 00 00 00
+#
+name: 2
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 05 00 00 00
+#
+name: 3
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 06 00 00 00
+#
+name: 4
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 08 00 00 00
+#
+name: 5
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 09 00 00 00
+#
+name: 6
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 0A 00 00 00
+#
+name: 7
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 0C 00 00 00
+#
+name: 8
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 0D 00 00 00
+#
+name: 9
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 0E 00 00 00
+#
+name: Plus_100
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 23 00 00 00
+#
+name: 0
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 11 00 00 00
+#
+name: Pre_ch
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 13 00 00 00
+#
+name: Mute
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0F 00 00 00
+#
+name: Vol_up
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 07 00 00 00
+#
+name: Vol_dn
+type: parsed
+protocol: Samsung32
+address: 07 00 00 00
+command: 0B 00 00 00
+#
+name: Ch_next
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 12 00 00 00
+#
+name: Ch_prev
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 10 00 00 00
+#
+name: Info
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 35 00 00 00
+#
+name: Menu
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 1A 00 00 00
+#
+name: Guide
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 4F 00 00 00
+#
+name: Back
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 1B 00 00 00
+#
+name: Exit
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 2D 00 00 00
+#
+name: Up
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 60 00 00 00
+#
+name: Left
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 65 00 00 00
+#
+name: Enter
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 68 00 00 00
+#
+name: Right
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 62 00 00 00
+#
+name: Down
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 61 00 00 00
+#
+name: Aspect
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 3E 00 00 00
+#
+name: Add_Del
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 19 00 00 00
+#
+name: Mts
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 00 00 00 00
+#
+name: Caption
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 25 00 00 00
+#
+name: Fav_ch
+type: parsed
+protocol: Samsung32
+address: 09 00 00 00
+command: 44 00 00 00
