@@ -1,0 +1,93 @@
+Filetype: IR signals file
+Version: 1
+#
+# Channel Master 9537 antenna rotator remote and controller
+# Handheld remote is the transmitter. Model 9537 control box is the receiver.
+# Compatible controllers: 9537, 9521, 9521A, 9521HD, 9521HDXCU
+# NEC address 0xAC. HH1 mode, same code set as Pioneer cable boxes.
+#
+# Live captures: Power 0x1C, Up 0x10, 1 0x01.
+# Remaining buttons use the converted dump
+# _Converted_/Pronto/C/Channel_Master/ROTATOR_9537.ir
+#
+# Up and Down move the antenna. Digits enter a preset or a 3-digit compass heading.
+# The controller must be in HH1 for this remote to work.
+#
+name: Power
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 1C 00 00 00
+#
+name: Up
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 10 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 11 00 00 00
+#
+name: 1
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 01 00 00 00
+#
+name: 2
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 02 00 00 00
+#
+name: 3
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 03 00 00 00
+#
+name: 4
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 04 00 00 00
+#
+name: 5
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 05 00 00 00
+#
+name: 6
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 06 00 00 00
+#
+name: 7
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 07 00 00 00
+#
+name: 8
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 08 00 00 00
+#
+name: 9
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 09 00 00 00
+#
+name: 0
+type: parsed
+protocol: NEC
+address: AC 00 00 00
+command: 00 00 00 00
+#
