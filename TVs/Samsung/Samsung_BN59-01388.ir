@@ -50,7 +50,7 @@ name: Enter
 type: parsed
 protocol: Samsung32
 address: 07 00 00 00
-command: 62 00 00 00
+command: 68 00 00 00
 # 
 name: Back
 type: parsed
@@ -74,25 +74,25 @@ name: Ch_next
 type: parsed
 protocol: Samsung32
 address: 07 00 00 00
-command: 07 00 00 00
+command: 12 00 00 00
 # 
 name: Ch_prev
 type: parsed
 protocol: Samsung32
 address: 07 00 00 00
-command: 0B 00 00 00
+command: 10 00 00 00
 # 
 name: Vol_up
 type: parsed
 protocol: Samsung32
 address: 07 00 00 00
-command: 12 00 00 00
+command: 07 00 00 00
 # 
 name: Vol_dn
 type: parsed
 protocol: Samsung32
 address: 07 00 00 00
-command: 10 00 00 00
+command: 0B 00 00 00
 # 
 name: Netflix
 type: parsed
