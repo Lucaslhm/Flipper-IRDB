@@ -1,0 +1,147 @@
+Filetype: IR signals file
+Version: 1
+#
+# YABTF YXS-02 galaxy star projector (aurora + green laser stars,
+# bluetooth speaker). OEM model of Xingan Yixing Electronics, also sold
+# under other brands. Remote lost; codes found by sweeping all NEC
+# commands, button set as on Speakers/Generic_Unknown_Brand/bl-xk01.ir.
+# The receiver ignores the address, so any NEC address works.
+#
+# toggles the aurora; 69 and most of 61-ff do the same
+name: Aurora
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 45 00 00 00
+#
+# toggles the laser; 60 77 7a 83 87 97 9f c3 c7 d6 f3 do the same
+name: Laser
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 46 00 00 00
+#
+name: Brightness
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5E 00 00 00
+#
+# colours are channels that mix; each button toggles one
+name: Red
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 07 00 00 00
+#
+name: Green
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 47 00 00 00
+#
+name: Blue
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 19 00 00 00
+#
+name: White
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0D 00 00 00
+#
+# fades through red, green, blue, white; b9 does the same
+name: Fade
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 18 00 00 00
+#
+# fades through rb rg rw gb bw gw
+name: Fade_mix
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 1C 00 00 00
+#
+# r g b w rg gw rw rb gb w, laser blinking in step; pressed again, returns to the previous mode; a9 and b5 do the same
+name: Disco
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 44 00 00 00
+#
+# fades the stars in and out, about 30 s per cycle
+name: Laser_fade
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 5A 00 00 00
+#
+# speeds up the spin only, not the colour modes
+name: Spin_faster
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 0C 00 00 00
+#
+name: Spin_slower
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 08 00 00 00
+#
+# toggles bluetooth audio
+name: Bluetooth
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 16 00 00 00
+#
+name: Vol_up
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 09 00 00 00
+#
+name: Vol_down
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 15 00 00 00
+#
+name: Next
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 43 00 00 00
+#
+name: Prev
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 40 00 00 00
+#
+# beeps once; a4 does the same
+name: Timer_1h
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 52 00 00 00
+#
+# beeps twice; bd does the same
+name: Timer_2h
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 4A 00 00 00
+#
+# beeps three times; d5 does the same. cancel going by other remotes'
+# labels, not verified by waiting out a timer
+name: Timer_cancel
+type: parsed
+protocol: NEC
+address: 00 00 00 00
+command: 42 00 00 00
