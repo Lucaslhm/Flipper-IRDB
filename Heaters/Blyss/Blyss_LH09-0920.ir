@@ -1,0 +1,38 @@
+Filetype: IR signals file
+Version: 1
+#
+# Blyss LH09-0920 heater, 2000 W (Castorama, ref. 655906)
+# Read from the original 5-button remote. All keys confirmed on the heater.
+# Temp_up / Temp_down are the + and - keys. On the default screen they set the heat level
+# (3 levels: about 870, 1250 and 2100 W). F_C switches the display between Celsius and Fahrenheit.
+# Narrow receiver: aim straight at the display (within about 45 degrees), reflections do not work.
+#
+name: Power
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0D 00 00 00
+#
+name: Mode
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1E 00 00 00
+#
+name: Temp_up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1C 00 00 00
+#
+name: Temp_down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 04 00 00 00
+#
+name: F_C
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 06 00 00 00
