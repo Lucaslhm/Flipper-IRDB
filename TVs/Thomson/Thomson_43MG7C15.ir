@@ -3,6 +3,8 @@ Version: 1
 #
 # Thomson 43MG7C15 43" Mini LED 4K Google TV
 # https://www.alza.cz/43-thomson-43mg7c15-d13128397.htm
+# Remote model: RC112GU (marked SRC-4020-01 inside the battery cover)
+# Thomson also lists this remote for its UG5C14, QG5C14, QG6C14, QG7C14 and MG7C15 series
 #
 name: Power
 type: parsed
