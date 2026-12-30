@@ -168,7 +168,7 @@ protocol: NEC
 address: 88 00 00 00
 command: 48 00 00 00
 #
-name: Live_TV_Guide
+name: Guide
 type: parsed
 protocol: NEC
 address: 88 00 00 00
@@ -222,7 +222,7 @@ protocol: NEC
 address: 88 00 00 00
 command: 63 00 00 00
 #
-name: Prime_Video
+name: Prime_video
 type: parsed
 protocol: NEC
 address: 88 00 00 00
@@ -240,7 +240,7 @@ protocol: NEC
 address: 88 00 00 00
 command: BE 00 00 00
 #
-name: Live_TV
+name: Live_tv
 type: parsed
 protocol: NEC
 address: 88 00 00 00
